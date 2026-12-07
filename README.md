@@ -1,4 +1,5 @@
 # ISM2411 Capstone — Small-Business Loan Portfolio
+#YOUTUBE VIDEO
 [Python for Business ISM2411 Capstone Project](https://www.youtube.com/watch?v=DpAqc3awKkc)
 
 Author: Alexander Stroze
